@@ -1,0 +1,6 @@
+<resources>
+    <color name="sf_bg">#F4F7FB</color>
+    <color name="sf_primary">#5567FF</color>
+    <color name="sf_primary_dark">#3441C5</color>
+    <color name="sf_text">#101828</color>
+</resources>
